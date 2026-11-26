@@ -36,6 +36,7 @@ public class BlockDataFixer implements IFixableData {
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "summoner"), new ResourceLocation(ThaumicTinkerer.MOD_ID, "necromancy_tablet"));
 
         // These blocks do not exist in this mod, turn them to something else
+        //TODO: Animation tablet needs a new datafixer
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "animation_tablet"), new ResourceLocation("minecraft", "observer"));
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "chlorophyte_ore"), new ResourceLocation("minecraft", "iron_ore"));
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "dummy_nitor"), new ResourceLocation("minecraft", "air"));
@@ -45,6 +46,7 @@ public class BlockDataFixer implements IFixableData {
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "infused_grain_block"), new ResourceLocation("minecraft", "air"));
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "infusion_spark"), new ResourceLocation("minecraft", "air"));
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "light_gas"), new ResourceLocation("minecraft", "air"));
+        //TODO: Maybe detect if TWU is loaded and swap to its enchanter
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "osmotic_enchanter"), new ResourceLocation("minecraft", "enchanting_table"));
         BLOCK_NAME_MAPPINGS.put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "shadow_gas"), new ResourceLocation("minecraft", "air"));
     }

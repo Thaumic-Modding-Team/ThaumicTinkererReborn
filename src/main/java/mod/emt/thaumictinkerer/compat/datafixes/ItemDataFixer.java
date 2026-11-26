@@ -43,6 +43,7 @@ public class ItemDataFixer implements IFixableData {
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "summoner"), new ResourceLocation(ThaumicTinkerer.MOD_ID, "necromancy_tablet"));
 
         // These items do not exist in this mod, turn them to something else
+        //TODO: Animation tablet needs a new datafixer
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "animation_tablet"), new ResourceLocation("minecraft", "observer"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "block_talisman"), new ResourceLocation(ThaumicTinkerer.MOD_ID, "consuming_sigil"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "blood_sword"), new ResourceLocation(ThaumicTinkerer.MOD_ID, "condor_sword"));
@@ -63,6 +64,7 @@ public class ItemDataFixer implements IFixableData {
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "infusion_spark"), new ResourceLocation("minecraft", "air"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "light_gas"), new ResourceLocation("minecraft", "air"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "mob_aspect"), new ResourceLocation("minecraft", "air"));
+        //TODO: Maybe detect if TWU is loaded and swap to its enchanter
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "osmotic_enchanter"), new ResourceLocation("minecraft", "enchanting_table"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "revealing_helm"), new ResourceLocation(Thaumcraft.MODID, "goggles"));
         put(new ResourceLocation(ThaumicTinkerer.MOD_ID, "shadow_gas"), new ResourceLocation("minecraft", "air"));
