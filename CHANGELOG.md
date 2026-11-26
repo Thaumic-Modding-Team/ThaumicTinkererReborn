@@ -2,6 +2,7 @@
 ## 1.1.1
 ### Fixed
 - Fixed Efreet's Flame research arrow pointing the wrong direction (yes it bothered me)
+- Fixed Thrown Gas Phial renderer loading on servers
 
 ---
 
