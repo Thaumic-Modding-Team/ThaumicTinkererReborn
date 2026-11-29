@@ -33,7 +33,7 @@ public abstract class AbstractTileAttractor<S extends Entity> extends TileEntity
     public void readFromNBT(@NotNull NBTTagCompound compound) {
         super.readFromNBT(compound);
         this.getStackHandler().deserializeNBT(compound.getCompoundTag("inventory"));
-        this.setIsWhitelist(compound.getBoolean("isWhitelist"));
+        this.isWhitelist = compound.getBoolean("isWhitelist");
     }
 
     @Override

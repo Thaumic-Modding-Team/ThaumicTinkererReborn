@@ -38,7 +38,7 @@ public class TilePlayerAttractor extends AbstractTileAttractor<EntityPlayer> {
     @Override
     public void readFromNBT(@NotNull NBTTagCompound compound) {
         super.readFromNBT(compound);
-        this.setIgnoreSneak(compound.getBoolean("ignoreSneak"));
+        this.ignoreSneak = compound.getBoolean("ignoreSneak");
     }
 
     @Override
