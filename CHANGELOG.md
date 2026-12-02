@@ -1,7 +1,7 @@
 # Thaumic Tinkerer: Reborn Changelog
 ## 1.1.1
 ### Fixed
-- Fixed Efreet's Flame research arrow pointing the wrong direction (yes it bothered me)
+- Fixed Efreet's Flame research arrow pointing the wrong direction (yes it bothered us)
 - Fixed Thrown Gas Phial renderer loading on servers
 - Fixed Attractors voiding inventory on world reload when whitelist is set to true
 
